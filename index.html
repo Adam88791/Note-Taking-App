@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./style.css">
+    <title>Taking Note App</title>
+</head>
+<body>
+    <div class="container">
+            <!-- This is the title for the note-taking app -->
+            <h1>Store your daily thoughts</h1>
+            <!-- This is the main content area for the note-taking app -->
+            <div class="topbar">
+                <!-- smalle title -->
+                <p>Daily Note</p>
+                <div class="searching-add">
+                <!-- button to add notes -->
+                <button class="addnote">Add Note</button>
+                </div>
+                
+            </div>
+        <!-- search filter -->
+                <div class="searchbuttons">
+                    <button><i class="fa-solid fa-list"></i> All Notes</button>
+                    <button><i class="fa-solid fa-user"></i> Personal</button>
+                    <button><i class="fa-solid fa-briefcase"></i> Work</button>
+                    <button><i class="fa-solid fa-lightbulb"></i> Ideas</button>
+                    <button><i class="fa-solid fa-clock"></i> Reminder</button>
+                </div>
+            
+            <!-- content start -->
+            <section id="content">
+                <!-- note items will be added here dynamically -->
+            </section>
+
+            <!-- content end -->
+            <section  id="addinput">
+                <div class="parent">
+                    <h2>Add a New Note</h2>
+                    <label for="note-title">Title</label>
+                    <input type="text" id="note-title" placeholder="Note Title">
+                    <label for="note-content">Content</label>
+                    <textarea id="note-content" rows="4" placeholder="Write your note here..."></textarea>
+                    <div class="category-spans">
+                    <span class="category-span" data-category="work">Work</span>
+                    <span class="category-span" data-category="personal">Personal</span>
+                    <span class="category-span" data-category="ideas">Ideas</span>
+                    <span class="category-span" data-category="reminder">Reminder</span>
+                    </div>
+                    <button id="cancel-btn">Cancel</button>
+                    <button id="save-note">Save Note</button>
+                </div>
+            </section>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>

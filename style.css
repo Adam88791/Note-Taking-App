@@ -1,0 +1,247 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap");
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+    /* padding: 20px; */
+}
+.container {
+    max-width: 80%;
+    margin: auto;
+    padding: 1rem;
+}
+
+/* Note Item Styles */
+h1 {
+    text-align: center;
+    color: #4f46e5;
+    font-weight: 1000;
+}
+
+.container .topbar {        
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 25px 0;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 2px 4px rgba(1,1,1,0.2);
+    background-color: #fff;
+}
+
+.container .topbar p {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.container .topbar .searching-add button {
+    padding: 9px 12px;
+    border-radius: 10px;
+    border: none;
+    background-color: #4f46e5;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+.container .topbar .searching-add button:hover {
+    background-color: #3730a3;
+}   
+.container .topbar .searching-add select {
+    padding: 9px 12px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.container .topbar .searching-add select option {
+    font-size: 11px;
+    background-color: black;
+    color: #fff;
+    border-radius: 5px;
+}
+
+.container .searchbuttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 16px ;
+}
+.container .searchbuttons button {
+    margin: 0 5px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: none;
+    background-color: #4f46e5;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 16px ;
+}
+@media (max-width: 550px) {
+    .container {
+        max-width: 95%;
+        padding: 10px;
+    }
+    h1 {
+        font-size: 30px;
+    }
+    .container .topbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .container .searchbuttons {
+        flex-wrap: wrap;
+    }
+}
+
+/* Note Item Styles end*/
+/* Content Section */
+#content {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    grid-template-rows: masonry;
+    gap: 20px;
+}
+
+#content .note-item {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    position: relative;
+}
+
+#content .note-item .card-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+#content .note-item .card-title h2 {
+    font-size: 16px;
+    font-weight: 900;
+}
+#content .note-item .card-title i {
+    color: #e11d48;
+    cursor: pointer;
+}
+#content .note-item p {
+    font-size: 14px;
+    margin-bottom: 2rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    height: auto;
+}
+#content .note-item .note-category {
+    font-size: 12px;
+    color: #fff;
+    font-weight: 600;
+    border: 1px solid #ccc;
+    padding: 8px;
+    border-radius: 18px;
+    background-color: rgb(111, 111, 220);
+    position: absolute;
+    bottom: 10px;
+}
+@media (max-width: 550px) {
+    #content {
+        grid-template-columns: 1fr;
+    }
+    #content .note-item {
+        width: 100%;
+    }
+}
+/* Content Section end */
+/* Add Input Section */
+#addinput {
+    background-color: rgba(195, 172, 172, 0.379);
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+#addinput.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+#addinput .parent {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#addinput .parent h2 {
+    font-weight: 800;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+#addinput .parent label {
+    font-size: 13px;
+    font-weight: 900;
+    margin: 10px 0 5px 0;
+}
+
+#addinput .parent input,
+#addinput .parent textarea{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    font-weight: 600;
+    resize: none;
+    font-family: "Montserrat", sans-serif;
+}
+#addinput .parent textarea {
+    font-weight: 200;
+}
+#addinput .parent span {
+    font-size: 12px;
+    color: #fff;
+    font-weight: 600;
+    border: 1px solid #ccc;
+    padding: 8px;
+    border-radius: 18px;
+    background-color: rgb(111, 111, 220);
+    margin: 10px 5px;
+    display: inline-block;
+    cursor: pointer;
+}
+#addinput .parent span.clicked {
+    border: 2px solid black;
+}
+#addinput .parent span:hover {
+    background-color: rgb(81, 81, 199);
+}
+
+#addinput .parent button {
+    display: inline-block;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #4f46e5;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+}
