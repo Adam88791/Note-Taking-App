@@ -34,4 +34,4 @@ You can create notes with a title, content, and category, then manage them easil
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/note-taking-app.git
+   https://adam88791.github.io/Note-Taking-App/
