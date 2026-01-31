@@ -19,7 +19,7 @@ You can create notes with a title, content, and category, then manage them easil
 
 - HTML
 - CSS
-- JavaScript (Vanilla JS)
+- JavaScript 
 - Local Storage API
 
 ## 📂 How It Works
@@ -34,4 +34,7 @@ You can create notes with a title, content, and category, then manage them easil
 
 1. Clone the repository:
    ```bash
-   https://adam88791.github.io/Note-Taking-App/
+   https://github.com/Adam88791/Note-Taking-App.git
+
+Or try it live demo here:
+
