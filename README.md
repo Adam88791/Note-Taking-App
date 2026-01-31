@@ -37,4 +37,5 @@ You can create notes with a title, content, and category, then manage them easil
    https://github.com/Adam88791/Note-Taking-App.git
 
 Or try it live demo here:
+    https://notetakiing.netlify.app/
 
